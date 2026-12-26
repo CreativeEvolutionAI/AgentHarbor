@@ -14,3 +14,8 @@ __pycache__/
 deploy/seccomp.json
 deploy/data/
 deploy/authorized_keys
+windows/**/bin/
+windows/**/obj/
+windows/.vs/
+windows/**/*.user
+windows/out/
