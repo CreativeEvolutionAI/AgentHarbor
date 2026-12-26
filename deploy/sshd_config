@@ -1,0 +1,23 @@
+Port 2222
+HostKey /hostkeys/ed25519
+AuthorizedKeysFile /etc/ssh/dev_keys
+AllowUsers dev
+AuthenticationMethods publickey
+PermitRootLogin no
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitEmptyPasswords no
+UsePAM no
+AllowAgentForwarding no
+AllowStreamLocalForwarding no
+X11Forwarding no
+GatewayPorts no
+PermitTunnel no
+PermitUserEnvironment no
+AllowTcpForwarding yes
+PermitListen 127.0.0.1:18789
+PermitOpen 127.0.0.1:* localhost:* [::1]:*
+MaxAuthTries 3
+ClientAliveInterval 45
+ClientAliveCountMax 3
+Subsystem sftp internal-sftp

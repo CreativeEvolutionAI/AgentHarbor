@@ -1,0 +1,19 @@
+services:
+  workspace:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:22282:2222"
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ./authorized_keys:/keys/authorized_keys:ro
+      - ./data/projects:/projects
+      - home:/home/dev
+      - hostkeys:/hostkeys
+    pids_limit: 512
+    mem_limit: 3g
+    cpus: 2
+volumes:
+  home:
+  hostkeys:

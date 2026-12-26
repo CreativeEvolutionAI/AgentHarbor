@@ -1,0 +1,4 @@
+services:
+  workspace:
+    security_opt:
+      - seccomp=./seccomp.json

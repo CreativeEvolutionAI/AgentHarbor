@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+*.log
+*.zip
+*.dmg
+.env*
+*.key
+*.pem
+*.pub
+*.local.*
+__pycache__/
+deploy/seccomp.json
+deploy/data/
+deploy/authorized_keys
